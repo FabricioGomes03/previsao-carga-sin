@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Dados (baixados pelo pipeline; não versionar)
+data/
+
+# Artefatos grandes / logs
+reports/predictions.parquet
+reports/run.log
+
+# Segredos e ambiente local
+.env
+.env.*
+!.env.example
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
